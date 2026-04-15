@@ -90,4 +90,5 @@ class DefaultFirebaseOptions {
     storageBucket: 'daftarbelanja-42e3f.firebasestorage.app',
     measurementId: 'G-FGBTK82PK2',
   );
+
 }
